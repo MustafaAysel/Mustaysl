@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4985339350796997" crossorigin="anonymous"></script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V57JK6M92B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-V57JK6M92B');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="siteTitle">Türk Şahsiyetler</title>
+    
+    <link rel="icon" href="kurt.jpg" type="image/jpeg">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .more-link {
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 2px 8px;
+            border-radius: 10px;
+            transition: 0.3s;
+            z-index: 5;
+        }
+        .more-link:hover {
+            color: #fff;
+            background: rgba(255, 0, 0, 0.5);
+        }
+        .card { position: relative; }
+    </style>
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="language-switch">
+        <button onclick="dilDegistir('tr')" id="btnTR" class="active">TR</button>
+        <button onclick="dilDegistir('en')" id="btnEN">EN</button>
+    </div>
+
+    <header>
+        <h1 id="mainHeader">Türk Şahsiyetler</h1>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" onkeyup="aramaYap()" placeholder="Bir şahsiyet ara...">
+        </div>
+        
+        <div class="category-filter">
+            <button onclick="filtrele('hepsi')" class="filter-btn active" id="btnHepsi">Hepsi</button>
+            <button onclick="filtrele('askeri')" class="filter-btn" id="btnAskeri">Askeri</button>
+            <button onclick="filtrele('siyasi')" class="filter-btn" id="btnSiyasi">Siyasi</button>
+            <button onclick="filtrele('edebiyat')" class="filter-btn" id="btnEdebiyat">Edebiyat</button>
+            <button onclick="filtrele('bilim')" class="filter-btn" id="btnBilim">Bilim</button>
+            <button onclick="filtrele('mimari')" class="filter-btn" id="btnMimari">Mimari</button>
+            <button onclick="filtrele('spor')" class="filter-btn" id="btnSpor">Spor</button>
+        </div>
+    </header>
+
+    <main class="container" id="cardContainer">
+        <div class="card askeri siyasi edebiyat bilim mimari spor">
+            <a href="https://tr.wikipedia.org/wiki/Mustafa_Kemal_Atatürk" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🇹🇷🕯️</div>
+            <img src="ataturk.jpg" alt="Mustafa Kemal Ataturk" class="card-image">
+            <h3 class="name">Mustafa Kemal Atatürk</h3>
+            <p class="short-desc">Türkiye Cumhuriyeti'nin kurucusu.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(0)">İncele</a>
+        </div>
+
+        <div class="card askeri">
+            <a href="https://tr.wikipedia.org/wiki/Enver_Paşa" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">☪️🎖️</div>
+            <img src="enver_pasa.jpg" alt="Enver Pasa" class="card-image">
+            <h3 class="name">İsmail Enver Paşa</h3>
+            <p class="short-desc">Osmanlı'nın son dönemi askeri lideri.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(1)">İncele</a>
+        </div>
+
+        <div class="card askeri">
+            <a href="https://tr.wikipedia.org/wiki/Fahreddin_Paşa" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🕌🌵</div>
+            <img src="fahrettin_pasa.jpg" alt="Fahrettin Pasa" class="card-image">
+            <h3 class="name">Fahrettin Paşa</h3>
+            <p class="short-desc">Medine Müdafii efsanevi komutan.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(2)">İncele</a>
+        </div>
+
+        <div class="card askeri">
+            <a href="https://tr.wikipedia.org/wiki/I._Selim" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🐪👑</div>
+            <img src="yavuz_sultan_selim.jpg" alt="Yavuz Sultan Selim" class="card-image">
+            <h3 class="name">Yavuz Sultan Selim</h3>
+            <p class="short-desc">Osmanlı'nın ilk halifesi ve fatihi.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(3)">İncele</a>
+        </div>
+
+        <div class="card siyasi">
+            <a href="https://tr.wikipedia.org/wiki/Muhsin_Yazıcıoğlu" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🌙🏛️</div>
+            <img src="muhsin_yazicioglu.jpg" alt="Muhsin Yazicioglu" class="card-image">
+            <h3 class="name">Muhsin Yazıcıoğlu</h3>
+            <p class="short-desc">Siyasetçi ve vatan sevdalısı lider.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(4)">İncele</a>
+        </div>
+
+        <div class="card askeri">
+            <a href="https://tr.wikipedia.org/wiki/II._Mehmed" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🏰⛵</div>
+            <img src="fatih_sultan_mehmed.jpg" alt="Fatih Sultan Mehmed" class="card-image">
+            <h3 class="name">Fatih Sultan Mehmed</h3>
+            <p class="short-desc">İstanbul'un fatihi.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(5)">İncele</a>
+        </div>
+
+        <div class="card edebiyat">
+            <a href="https://tr.wikipedia.org/wiki/Yunus_Emre" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🌹✍️</div>
+            <img src="yunus_emre.jpg" alt="Yunus Emre" class="card-image">
+            <h3 class="name">Yunus Emre</h3>
+            <p class="short-desc">Anadolu tasavvufunun ölümsüz ozanı.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(6)">İncele</a>
+        </div>
+
+        <div class="card edebiyat">
+            <a href="https://tr.wikipedia.org/wiki/Mehmet_Âkif_Ersoy" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🇹🇷✍️</div>
+            <img src="mehmet_akif.jpg" alt="Mehmet Akif" class="card-image">
+            <h3 class="name">Mehmet Akif Ersoy</h3>
+            <p class="short-desc">İstiklal Şairi.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(7)">İncele</a>
+        </div>
+
+        <div class="card bilim">
+            <a href="https://tr.wikipedia.org/wiki/Aziz_Sancar" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🧬🏅</div>
+            <img src="aziz_sancar.jpg" alt="Aziz Sancar" class="card-image">
+            <h3 class="name">Aziz Sancar</h3>
+            <p class="short-desc">Nobel ödüllü bilim insanı.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(8)">İncele</a>
+        </div>
+
+        <div class="card spor">
+            <a href="https://tr.wikipedia.org/wiki/Naim_Süleymanoğlu" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🏋️‍♂️🥇</div>
+            <img src="naim_suleymanoglu.jpg" alt="Naim Suleymanoglu" class="card-image">
+            <h3 class="name">Naim Süleymanoğlu</h3>
+            <p class="short-desc">Efsanevi halterci.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(9)">İncele</a>
+        </div>
+
+        <div class="card spor">
+            <a href="https://tr.wikipedia.org/wiki/Mete_Gazoz" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🏹🎯</div>
+            <img src="mete_gazoz.jpg" alt="Mete Gazoz" class="card-image">
+            <h3 class="name">Mete Gazoz</h3>
+            <p class="short-desc">Olimpiyat şampiyonu okçumuz.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(10)">İncele</a>
+        </div>
+
+        <div class="card siyasi">
+            <a href="https://tr.wikipedia.org/wiki/Alparslan_Türkeş" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🐺🏛️</div>
+            <img src="alparslan_turkes.jpg" alt="Alparslan Turkes" class="card-image">
+            <h3 class="name">Alparslan Türkeş</h3>
+            <p class="short-desc">Türk siyasetinin 'Başbuğ'u.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(11)">İncele</a>
+        </div>
+
+        <div class="card askeri">
+            <a href="https://tr.wikipedia.org/wiki/Sabiha_Gökçen" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">✈️☁️</div>
+            <img src="sabiha_gokcen.jpg" alt="Sabiha Gokcen" class="card-image">
+            <h3 class="name">Sabiha Gökçen</h3>
+            <p class="short-desc">Dünyanın ilk kadın savaş pilotu.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(12)">İncele</a>
+        </div>
+
+        <div class="card askeri">
+            <a href="https://tr.wikipedia.org/wiki/Ömer_Halisdemir" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🛡️🎖️</div>
+            <img src="omer_halisdemir.jpg" alt="Omer Halisdemir" class="card-image">
+            <h3 class="name">Ömer Halisdemir</h3>
+            <p class="short-desc">Milli kahraman kahraman astsubay.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(13)">İncele</a>
+        </div>
+
+        <div class="card mimari">
+            <a href="https://tr.wikipedia.org/wiki/Mimar_Sinan" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🕌📐</div>
+            <img src="mimar_sinan.jpg" alt="Mimar Sinan" class="card-image">
+            <h3 class="name">Mimar Sinan</h3>
+            <p class="short-desc">Osmanlı'nın baş mimarı.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(14)">İncele</a>
+        </div>
+
+        <div class="card mimari">
+            <a href="https://tr.wikipedia.org/wiki/Sedefkâr_Mehmed_Ağa" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">🔷🕌</div>
+            <img src="sedefkar_mehmed.jpg" alt="Sedefkar Mehmed" class="card-image">
+            <h3 class="name">Sedefkar Mehmed Ağa</h3>
+            <p class="short-desc">Sultanahmet Camii'nin mimarı.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(15)">İncele</a>
+        </div>
+
+        <div class="card bilim">
+            <a href="https://tr.wikipedia.org/wiki/Cahit_Arf" target="_blank" class="more-link">Daha Fazla</a>
+            <div class="category-icon">📐🔢</div>
+            <img src="cahit_arf.jpg" alt="Cahit Arf" class="card-image">
+            <h3 class="name">Cahit Arf</h3>
+            <p class="short-desc">Dünyaca ünlü matematikçi.</p>
+            <a href="javascript:void(0)" class="btn view-btn" onclick="detayHazirla(16)">İncele</a>
+        </div>
+    </main>
+
+    <a href="mailto:pcbilgisayar40@gmail.com" class="contact-fab"><span>📩</span></a>
+
+    <div id="bioModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modalTitle">...</h2>
+            <hr style="border:0; height:1px; background:rgba(255,255,255,0.2); margin:20px 0;">
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <script>
+        const dilVerisi = {
+            tr: {
+                title: "Türk Şahsiyetler", header: "Türk Şahsiyetler", searchPlaceholder: "Bir şahsiyet ara...", viewBtn: "İncele",
+                more: "Daha Fazla",
+                filter: ["Hepsi", "Askeri", "Siyasi", "Edebiyat", "Bilim", "Mimari", "Spor"],
+                data: [
+                    { name: "Mustafa Kemal Atatürk", desc: "Türkiye Cumhuriyeti'nin kurucusu.", bio: "Mustafa Kemal Atatürk (1881-1938), modern Türkiye'nin kurucusu ve ilk Cumhurbaşkanıdır. Çanakkale'de parlayan askeri dehası, Kurtuluş Savaşı'ndaki başkomutanlığı ile bir milleti esaretten kurtarmıştır. Cumhuriyet'in ilanıyla birlikte hukuk, eğitim, ekonomi ve sosyal alanda gerçekleştirdiği devrimlerle çağdaş bir devlet inşa etmiştir. Laiklik, milliyetçilik ve halkçılık gibi temel ilkelerle şekillendirdiği vizyonu, 'Yurtta Sulh, Cihanda Sulh' sözüyle küresel barışı hedeflemiştir. Bilime ve akla dayalı modern Türkiye vizyonu, bugün hala yol göstermeye devam etmektedir." },
+                    { name: "İsmail Enver Paşa", desc: "Osmanlı'nın son dönemi askeri lideri.", bio: "İsmail Enver Paşa (1881-1922), Osmanlı İmparatorluğu'nun son döneminde Harbiye Nazırı ve Başkumandan Vekili olarak görev yapmıştır. İttihat ve Terakki Cemiyeti'nin en güçlü liderlerinden biri olan Enver Paşa, Osmanlı ordusunun modernize edilmesinde büyük rol oynamıştır. Birinci Dünya Savaşı sırasında Kafkasya Cephesi'nde Türk birliklerine komuta etmiştir. İmparatorluğun dağılmasından sonra Türkistan coğrafyasında Türk birliği ve bağımsızlığı için savaşmış, 4 Ağustos 1922'de Tacikistan'da bir çatışma sırasında şehit düşmüştür. Hayatı, vatanseverlik ve büyük idealler peşinde geçen bir mücadele örneğidir." },
+                    { name: "Fahrettin Paşa", desc: "Medine Müdafii efsanevi komutan.", bio: "Ömer Fahrettin Paşa (1868-1948), Birinci Dünya Savaşı boyunca 'Medine Müdafii' ve 'Çöl Kaplanı' olarak ün salmıştır. Mondros Mütarekesi imzalanmasına rağmen Medine'yi tam 2 yıl 7 ay boyunca her türlü imkansızlığa rağmen İngilizlere teslim etmemiştir. Kutsal emanetlerin zarar görmemesi için büyük bir titizlikle İstanbul'a gönderilmesini sağlamış, Hz. Muhammed'in kabrini son ana kadar savunmuştur. Sadakati, disiplini ve azmiyle Türk askerinin onurunu tarihe altın harflerle kazımıştır." },
+                    { name: "Yavuz Sultan Selim", desc: "Osmanlı'nın ilk halifesi ve fatihi.", bio: "Yavuz Sultan Selim (1470-1520), Osmanlı İmparatorluğu'nun 9. padişahıdır. Sadece 8 yıl tahtta kalmasına rağmen devletin sınırlarını 2,5 katına çıkarmıştır. Çaldıran, Mercidabık ve Ridaniye seferleriyle Safevi ve Memlük devletlerini mağlup ederek İslam dünyasının birliğini sağlamış, Mukaddes Emanetleri İstanbul'a getirerek ilk Osmanlı Halifesi unvanını almıştır. Hazineyi tamamen doldurmuş ve 'Hâdimü'l-Haremeyn' (Mekke ve Medine'nin Hizmetkârı) unvanını bizzat kullanmıştır." },
+                    { name: "Muhsin Yazıcıoğlu", desc: "Siyasetçi ve vatan sevdalısı lider.", bio: "Muhsin Yazıcıoğlu (1954-2009), Türk siyasetinin en dürüst and ilkeli figürlerinden biri olarak kabul edilir. Büyük Birlik Partisi'nin (BBP) kurucu genel başkanıdır. Gençlik yıllarından itibaren milli ve manevi değerlerin savunucusu olmuş, hapis yattığı dönemlerde bile devletine olan bağlılığından ödün vermemiştir. Şair kimliğiyle de bilinen Yazıcıoğlu, 'Düz yaşayacağız, dik duracağız' sözüyle Türk milletinin gönlünde yer edinmiştir. 2009 yılında şüpheli bir helikopter kazasında hayatını kaybetmiştir." },
+                    { name: "Fatih Sultan Mehmed", desc: "İstanbul'un fatihi.", bio: "Fatih Sultan Mehmed (1432-1481), 1453'te İstanbul'u fethederek Bizans İmparatorluğu'na son vermiş ve Orta Çağ'ı kapatıp Yeni Çağ'ı açmıştır. Peygamber efendimizin övgüsüne mazhar olan büyük bir komutan ve entelektüeldir. 7 dil bilmesi, astronomi ve mühendisliğe olan ilgisiyle tanınır. Karadan gemi yürütme dehasıyla imkansızı başarmış, fetihten sonra İstanbul'u bir bilim ve kültür merkezi haline getirmiştir. Kanunnameleriyle devlet yapısını sistemleştirmiş, hoşgörüye dayalı yönetim anlayışıyla farklı dinlerin bir arada yaşamasını sağlamıştır." },
+                    { name: "Yunus Emre", desc: "Anadolu tasavvufunun ölümsüz ozanı.", bio: "Yunus Emre (1240-1321), Türk dilinin ve halk edebiyatının en büyük ustalarından biridir. Anadolu'da Türkçe şiirin öncüsü olmuştur. Tasavvuf düşüncesini 'Yaratılanı severiz, Yaradan'dan ötürü' felsefesiyle halkın anlayacağı sade bir dille anlatmıştır. İnsan sevgisi, barış ve kardeşlik üzerine kurulu şiirleri, yüzyıllar geçmesine rağmen evrenselliğini korumaktadır. Şiirleri Divan ve Risâletü’n-Nushiyye eserlerinde toplanmıştır." },
+                    { name: "Mehmet Akif Ersoy", desc: "İstiklal Şairi.", bio: "Mehmet Akif Ersoy (1873-1936), sadece bir şair değil, aynı zamanda bir düşünür, veteriner hekim ve milletvekilidir. Milli Mücadele'nin manevi mimarlarından biridir. 12 Mart 1921'de kabul edilen İstiklal Marşı'nı yazmış, kazandığı para ödülünü kahraman ordumuza bağışlamıştır. 'Safahat' adlı eseriyle Türk edebiyatına muazzam bir miras bırakmıştır. Hayatını vatanına ve halkının manevi kalkınmasına adamış, mütevazı yaşantısıyla örnek bir şahsiyet olmuştur." },
+                    { name: "Aziz Sancar", desc: "Nobel ödüllü bilim insanı.", bio: "Aziz Sancar (1946-), Mardin'de doğup dünya çapında bir bilim insanına dönüşen başarı hikayesinin kahramanıdır. Hücrelerin hasar gören DNA'ları nasıl onardığını ve genetik bilgisini nasıl koruduğunu haritalandıran araştırmaları sayesinde 2015 Nobel Kimya Ödülü'nü kazanmıştır. Bu başarısı ile bilim dünyasında çığır açmış, ödülünü Anıtkabir'e bağışlayarak vatanseverliğini göstermiştir. DNA onarımı, kanser tedavisi ve biyolojik saat üzerine çalışmaları dünya tıbbı için büyük önem taşımaktadır." },
+                    { name: "Naim Süleymanoğlu", desc: "Efsanevi halterci.", bio: "Naim Süleymanoğlu (1967-2017), üst üste 3 kez Olimpiyat Şampiyonu olan tek halterciidir. 46 dünya rekoru kırmış, kendi ağırlığının 3 katından fazlasını kaldırarak 'Cep Herkülü' unvanını almıştır. 1988 Seul Olimpiyatları'nda kırdığı rekorlar hala spor tarihinin en büyük başarılarından biri kabul edilir. Bulgaristan'daki Türk zulmünü dünyaya duyurmak için Türkiye'ye iltica etmiş ve bir ulusun simgesi haline gelmiştir. Time dergisine kapak olan ilk Türk sporcudur." },
+                    { name: "Mete Gazoz", desc: "Olimpiyat şampiyonu okçumuz.", bio: "Mete Gazoz (1999-), 2020 Tokyo Olimpiyatları'nda altın madalya kazanarak Türkiye tarihinin okçuluktaki ilk olimpiyat şampiyonu olmuştur. Genç yaşına rağmen disiplini, konsantrasyonu ve kendine has tarzıyla dünya okçuluğunun zirvesine yerleşmiştir. 2023 yılında da Dünya Okçuluk Şampiyonu olarak başarısını perçinlemiştir. Bilime ve istatistiğe dayalı çalışma yöntemiyle modern sporun en önemli temsilcilerinden biridir." },
+                    { name: "Alparslan Türkeş", desc: "Türk siyasetinin 'Başbuğ'u.", bio: "Alparslan Türkeş (1917-1997), Milliyetçi Hareket Partisi'nin (MHP) kurucu lideridir. 'Dokuz Işık' doktrini ile Türk milliyetçiliğini modern siyasi bir sisteme dönüştürmüştür. Türk dünyasının birliği ve kalkınması için ömrü boyunca mücadele etmiştir. Devlet adamlığı ciddiyeti ve Türk gençliğine verdiği önemle 'Başbuğ' unvanını almıştır. Kıbrıs Barış Harekatı gibi milli meselelerdeki kararlı duruşuyla tarihteki yerini almıştır." },
+                    { name: "Sabiha Gökçen", desc: "Dünyanın ilk kadın savaş pilotu.", bio: "Sabiha Gökçen (1913-2001), Atatürk'ün manevi kızı ve Türk havacılığının öncü ismidir. 1937 yılında Dersim Harekatı'na katılarak dünyanın ilk kadın savaş uçağı pilotu olmuştur. Kariyeri boyunca 8.000 saatten fazla uçuş yapmış, Türk kadınının her alanda olduğu gibi gökyüzünde de ne kadar başarılı olabileceğini kanıtlamıştır. Türk Hava Kurumu'nda başöğretmenlik yapmış ve binlerce pilot yetiştirmiştir. Adı, bugün İstanbul'un büyük havalimanlarından birinde yaşatılmaktadır." },
+                    { name: "Ömer Halisdemir", desc: "Milli kahraman kahraman astsubay.", bio: "Ömer Halisdemir (1974-2016), 15 Temmuz 2016 darbe girişimi sırasında tarihin akışını değiştiren kahraman bir astsubaydır. Özel Kuvvetler Komutanlığı'nı ele geçirmeye çalışan darbeci generali, canı pahasına vuran Halisdemir, darbenin başarısız olmasında kilit rol oynamıştır. Sadakati ve vatan sevgisiyle Türk milletinin bağımsızlık sembollerinden biri haline gelmiş, şehadetiyle bir ulusun kaderini etkilemiştir." },
+                    { name: "Mimar Sinan", desc: "Osmanlı'nın baş mimarı.", bio: "Mimar Sinan (1489-1588), 'Koca Sinan' lakabıyla bilinen dünyanın en büyük mimarlarından biridir. 3 padişah döneminde mimarbaşılık yapmış, 375'ten fazla eser bırakmıştır. Çıraklık eseri Şehzadebaşı, kalfalık eseri Süleymaniye ve ustalık eseri Selimiye camileri mimarlık tarihinin zirveleridir. Mühendislik zekası, depreme dayanıklı yapılar inşa etmesi ve akustik çözümleri bugün bile hayranlık uyandırmaktadır. Sadece cami değil; köprüler, kervansaraylar ve su kemerleri ile Osmanlı coğrafyasını inşa etmiştir." },
+                    { name: "Sedefkar Mehmed Ağa", desc: "Sultanahmet Camii'nin mimarı.", bio: "Sedefkar Mehmed Ağa, Mimar Sinan'ın en yetenekli öğrencilerinden biridir. 1609-1617 yılları arasında inşa edilen ve dünyada 'Mavi Cami' (Blue Mosque) olarak bilinen Sultanahmet Camii'nin mimarıdır. Altı minareli ilk cami olan bu eser, hem mimarisi hem de içindeki 20 bini aşkın İznik çinisiyle Osmanlı sanatının en zarif örneğidir. Aynı zamanda müzik ve sedef işlemeciliğinde bir deha olan Mehmed Ağa, mimariye estetik bir ruh katmıştır." },
+                    { name: "Cahit Arf", desc: "Dünyaca ünlü matematikçi.", bio: "Cahit Arf (1910-1997), dünyaca ünlü Türk matematikçidir. Sentetik geometri problemlerinin cetvel ve pergel yardımıyla çözülebilirliği üzerine yaptığı çalışmalarla tanınır. Kendi adıyla anılan 'Arf Değişmezi', 'Arf Halkaları' ve 'Arf Teoremi' gibi teorileri dünya matematik literatürüne kazandırmıştır. 'Matematik esas olarak sabır işidir. Belleyerek değil keşfederek anlamak gerekir' sözüyle bilimsel yaklaşımını özetlemiştir. 10 TL'lik banknotların arkasında resmi bulunan Arf, Türkiye'nin yetiştirdiği en parlak zekalardan biridir." }
+                ]
+            },
+            en: {
+                title: "Turkish Personages", header: "Turkish Personages", searchPlaceholder: "Search...", viewBtn: "Examine",
+                more: "More",
+                filter: ["All", "Military", "Political", "Literature", "Science", "Architecture", "Sports"],
+                data: [
+                    { name: "Mustafa Kemal Ataturk", desc: "Founder of the Republic of Turkey.", bio: "Mustafa Kemal Ataturk (1881-1938) was the visionary founder and first President of the Republic of Turkey. After leading the nation to victory in the War of Independence as the Commander-in-Chief, he initiated a series of radical reforms to transform the remnants of the Ottoman Empire into a modern, secular, and democratic nation-state. His reforms spanned across law, education, language, and women's rights. With his guiding philosophy 'Peace at home, peace in the world,' he established a lasting legacy of reason, science, and sovereignty that continues to shape modern Turkey today." },
+                    { name: "Ismail Enver Pasha", desc: "Late Ottoman military leader.", bio: "Ismail Enver Pasha (1881-1922) was a high-ranking military officer and a key leader of the Committee of Union and Progress. Serving as the Minister of War during World War I, he played a crucial role in modernizing the Ottoman military. After the war, he traveled to Central Asia to lead the Basmachi Movement against Soviet rule, striving for the unity and independence of Turkic peoples. He was martyred during a battle in present-day Tajikistan in 1922. His life remains a symbol of immense patriotic ambition and the quest for Turkic unity." },
+                    { name: "Fahrettin Pasha", desc: "Defender of Medina.", bio: "Omer Fahrettin Pasha (1868-1948), also known as the 'Tiger of the Desert,' was a legendary commander celebrated for his heroic defense of Medina during World War I. Despite the signing of the Armistice of Mudros, he refused to surrender the holy city to British and Arab forces for over two years under extreme conditions. He ensured the safe transport of sacred Islamic relics to Istanbul and protected the tomb of Prophet Muhammad until the very end, demonstrating extraordinary loyalty, discipline, and military honor." },
+                    { name: "Selim the Resolute", desc: "First Ottoman Caliph.", bio: "Yavuz Sultan Selim (1470-1520) was the 9th Sultan of the Ottoman Empire. Although his reign lasted only eight years, he nearly tripled the empire's size through his conquests in the East. By defeating the Safavids and Mamluks, he secured the unity of the Islamic world and brought the Holy Relics to Istanbul, becoming the first Ottoman Caliph. He was known for his iron will, administrative genius, and the title 'Servant of the Two Holy Cities' (Mecca and Medina)." },
+                    { name: "Muhsin Yazicioglu", desc: "Political leader and patriot.", bio: "Muhsin Yazicioglu (1954-2009) was an influential Turkish politician and the founder of the Great Unity Party (BBP). Known for his principled stance and unwavering commitment to national and spiritual values, he earned widespread respect across the political spectrum. He often emphasized the importance of integrity in politics, famously stating, 'We will live straight, and stand tall.' His life was tragically cut short in a suspicious helicopter crash in 2009, but he remains a beloved figure of patriotic resilience." },
+                    { name: "Mehmed the Conqueror", desc: "Conqueror of Istanbul.", bio: "Mehmed the Conqueror (1432-1481) was the 7th Sultan of the Ottoman Empire who achieved the legendary conquest of Constantinople in 1453 at the age of 21. This event marked the end of the Byzantine Empire and the Middle Ages. Mehmed was a true Renaissance man, fluent in seven languages and deeply interested in philosophy, science, and engineering. He transformed Istanbul into a cosmopolitan center of culture and knowledge and reorganized the state administration with his codex of laws, paving the way for the empire's global rise." },
+                    { name: "Yunus Emre", desc: "Immortal Sufi poet.", bio: "Yunus Emre (1240-1321) was a major figure in Turkish folk literature and Sufism. He was a pioneer in using the Turkish language for poetry during a time when Persian and Arabic were dominant. His poems, centered on divine love, humanism, and universal tolerance, aimed to make spiritual concepts accessible to common people. His philosophy of 'Love the created for the sake of the Creator' continues to resonate worldwide as a message of eternal peace and brotherhood." },
+                    { name: "Mehmet Akif Ersoy", desc: "National Poet.", bio: "Mehmet Akif Ersoy (1873-1936) was an eminent poet, scholar, and politician who composed the Turkish National Anthem, 'İstiklal Marşı.' He was a spiritual pillar of the Turkish National Movement, traveling across Anatolia to inspire the public. He refused the prize money for the anthem, donating it to the army instead. His masterpiece 'Safahat' is a profound social and religious commentary. He is remembered as the 'Poet of Independence' who lived a life of modesty and devotion to his nation." },
+                    { name: "Aziz Sancar", desc: "Nobel Laureate.", bio: "Aziz Sancar (1946-) is a world-renowned biochemist and molecular biologist. He was awarded the 2015 Nobel Prize in Chemistry for his mechanistic studies of DNA repair, mapping how cells repair damaged DNA and safeguard genetic information. Born in a small town in Mardin, Sancar's journey to the Nobel Prize is an inspiration for scientists worldwide. His work on the biological clock and cancer treatment has fundamental implications for global medicine." },
+                    { name: "Naim Suleymanoglu", desc: "Legendary weightlifter.", bio: "Naim Suleymanoglu (1967-2017), widely known as 'Pocket Hercules,' was the first weightlifter to win three Olympic gold medals at three different games. He set 46 world records and was capable of lifting more than three times his own body weight. His defection to Turkey in 1986 highlighted the oppression of the Turkish minority in Bulgaria, turning him into a national hero and a global sports icon. He was the first Turkish athlete to be featured on the cover of Time magazine." },
+                    { name: "Mete Gazoz", desc: "Olympic Champion Archer.", bio: "Mete Gazoz (1999-) made history by winning the first-ever Olympic gold medal in archery for Turkey at the 2020 Tokyo Olympics. Known for his intense focus and calm demeanor, Gazoz further solidified his status by becoming the World Archery Champion in 2023. His training methods integrate high-tech scientific data and psychology, making him a role model for the new generation of Turkish athletes." },
+                    { name: "Alparslan Turkes", desc: "The 'Basbug' of Turkish Politics.", bio: "Alparslan Turkes (1917-1997) was the founder and leader of the Nationalist Movement Party (MHP). He introduced the 'Nine Lights' doctrine, which shaped modern Turkish nationalism. Throughout his political career, he advocated for the unity and modernization of the Turkic world. Respectfully addressed as 'Basbug' (The Leader), he left a significant impact on the political landscape of Turkey, emphasizing discipline, patriotism, and the development of the Turkish youth." },
+                    { name: "Sabiha Gokcen", desc: "World's first female fighter pilot.", bio: "Sabiha Gokcen (1913-2001) was an aviation pioneer and one of the eight adoptive children of Ataturk. She became the world's first female fighter pilot in 1937 during her participation in military operations. With over 8,000 flight hours, she broke gender barriers and became a symbol of the modern Turkish woman. She served as a chief instructor at the Turkish Aeronautical Association and trained many pilots, leaving her name to one of Istanbul's major international airports." },
+                    { name: "Omer Halisdemir", desc: "National Hero and Soldier.", bio: "Omer Halisdemir (1974-2016) was a non-commissioned officer who became a national hero during the failed coup attempt on July 15, 2016. By following his commander's orders to stop the coup-plotters at the Special Forces Command, he neutralized a high-ranking pro-coup general, sacrificing his own life. His act of bravery is credited with changing the entire course of the night, making him a symbol of loyalty, courage, and the defense of democracy in Turkey." },
+                    { name: "Mimar Sinan", desc: "Ottoman Chief Architect.", bio: "Mimar Sinan (1489-1588), often called 'Sinan the Great,' was the chief Ottoman architect for three sultans. His architectural legacy includes more than 375 structures, including mosques, bridges, and aqueducts. His masterpieces—the Sehzade, Suleymaniye, and Selimiye mosques—are considered the pinnacle of Ottoman architecture. Sinan's engineering brilliance, particularly in earthquake resistance and acoustics, continues to be studied by architects and engineers around the world today." },
+                    { name: "Sedefkar Mehmed Agha", desc: "Architect of Blue Mosque.", bio: "Sedefkar Mehmed Agha was a brilliant student of Mimar Sinan and the architect of the world-famous Sultan Ahmed Mosque (the Blue Mosque), built between 1609 and 1617. Known for its unique six minarets and stunning blue İznik tilework, the mosque is a masterpiece of classical Ottoman architecture. Mehmed Agha was also a master of mother-of-pearl inlay (sedef), which reflects the intricate aesthetic detail present in his monumental designs." },
+                    { name: "Cahit Arf", desc: "Renowned Mathematician.", bio: "Cahit Arf (1910-1997) was a world-class Turkish mathematician best known for his work in algebraic number theory and differential geometry. He is the namesake of several mathematical concepts, including the 'Arf Invariant,' 'Arf Rings,' and the 'Arf Theorem.' His contributions to the global scientific community earned him numerous awards and international recognition. Arf’s face is featured on the 10 Turkish Lira banknote, honoring his intellectual legacy as one of the greatest minds Turkey has ever produced." }
+                ]
+            }
+        };
+
+        let mevcutDil = 'tr';
+
+        function dilDegistir(dil) {
+            mevcutDil = dil;
+            document.getElementById('siteTitle').innerText = dilVerisi[dil].title;
+            document.getElementById('mainHeader').innerText = dilVerisi[dil].header;
+            document.getElementById('searchInput').placeholder = dilVerisi[dil].searchPlaceholder;
+            
+            const moreLinks = document.querySelectorAll('.more-link');
+            moreLinks.forEach(link => link.innerText = dilVerisi[dil].more);
+
+            const btnIds = ["btnHepsi", "btnAskeri", "btnSiyasi", "btnEdebiyat", "btnBilim", "btnMimari", "btnSpor"];
+            btnIds.forEach((id, i) => {
+                if(document.getElementById(id)) document.getElementById(id).innerText = dilVerisi[dil].filter[i];
+            });
+
+            const names = document.querySelectorAll('.name');
+            const descs = document.querySelectorAll('.short-desc');
+            const btns = document.querySelectorAll('.view-btn');
+
+            dilVerisi[dil].data.forEach((item, index) => {
+                if(names[index]) names[index].innerText = item.name;
+                if(descs[index]) descs[index].innerText = item.desc;
+                if(btns[index]) btns[index].innerText = dilVerisi[dil].viewBtn;
+            });
+
+            document.getElementById('btnTR').classList.toggle('active', dil === 'tr');
+            document.getElementById('btnEN').classList.toggle('active', dil === 'en');
+        }
+
+        function filtrele(kategori) {
+            const cards = document.getElementsByClassName('card');
+            const btns = document.getElementsByClassName('filter-btn');
+            for (let btn of btns) btn.classList.remove('active');
+            event.target.classList.add('active');
+            for (let card of cards) {
+                card.style.display = (kategori === 'hepsi' || card.classList.contains(kategori)) ? "" : "none";
+            }
+        }
+
+        function detayHazirla(index) {
+            const veri = dilVerisi[mevcutDil].data[index];
+            document.getElementById("modalTitle").innerText = veri.name;
+            document.getElementById("modalText").innerText = veri.bio;
+            document.getElementById("bioModal").style.display = "flex";
+        }
+
+        document.querySelector(".close-btn").onclick = () => document.getElementById("bioModal").style.display = "none";
+        window.onclick = (e) => { if (e.target == document.getElementById("bioModal")) document.getElementById("bioModal").style.display = "none"; }
+
+        function aramaYap() {
+            let input = document.getElementById('searchInput').value.toLowerCase();
+            let cards = document.getElementsByClassName('card');
+            for (let card of cards) {
+                card.style.display = card.innerText.toLowerCase().includes(input) ? "" : "none";
+            }
+        }
+    </script>
+</body>
+</html>
